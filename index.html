@@ -23,7 +23,6 @@ section{padding:68px 0}.section-head{text-align:center;margin-bottom:32px}.secti
 .faq-list{max-width:800px;margin:auto;display:grid;gap:10px}.faq-list details{background:white;border:1px solid var(--line);border-radius:13px;padding:14px 18px}.faq-list summary{cursor:pointer;font-weight:800;color:var(--navy)}.faq-list p{color:var(--muted);font-size:14px;margin-bottom:0}
 footer{background:#26384d;color:#e9f0f4;padding:35px 0 20px}.footer-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:25px}.footer-brand img{width:160px;height:70px;object-fit:contain;background:white;border-radius:12px;padding:3px}.footer-grid h3{margin:0 0 10px;color:white}.footer-grid p,.footer-grid a{color:#cbd7df;font-size:14px}.footer-links{display:grid;gap:6px}.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:25px;padding-top:15px;text-align:center;font-size:12px;color:#cbd7df}
 .whatsapp{position:fixed;bottom:20px;left:20px;z-index:30;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:#20b96b;color:white;font-size:27px;box-shadow:0 8px 22px rgba(20,140,80,.3)}
-.areas{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.area{background:white;border:1px solid var(--line);border-radius:16px;padding:18px;display:flex;align-items:center;gap:10px;font-weight:800;color:var(--navy)}.area .pin{color:var(--teal-dark);font-size:18px}.area.todo{border:1px dashed #b9cdd6;background:#fbfdfd;color:#8a99a8;font-weight:700}.areas-note{text-align:center;color:var(--muted);font-size:13px;margin:18px auto 0;max-width:640px}@media(max-width:680px){.areas{grid-template-columns:1fr}}
 @media(max-width:900px){.navlinks{gap:13px;font-size:12px}.services{grid-template-columns:repeat(2,1fr)}.hero-grid{gap:20px}.booking-grid{grid-template-columns:1fr 1.5fr}}
 @media(max-width:680px){.nav{min-height:70px}.brand img{width:145px;height:60px}.menu{display:block}.navlinks{display:none;position:absolute;top:70px;right:4%;left:4%;padding:18px;background:white;border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);flex-direction:column;align-items:stretch}.navlinks.open{display:flex}.nav>.btn{display:none}.hero{padding:42px 0}.hero-grid{grid-template-columns:1fr;text-align:center}.hero p{margin-inline:auto}.hero-actions{justify-content:center}.hero-art{min-height:250px}.hero-card{max-width:340px;padding:17px}.hero-card .cross{height:145px}.float-note{right:0;bottom:8px}.services{grid-template-columns:1fr;gap:10px}.service{--pad-y:15px;--pad-x:12px}.service h3{font-size:14px}.service p{font-size:12px}.about-grid,.booking-grid,.footer-grid{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.form-card{padding:19px}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}section{padding:48px 0}.section-head{margin-bottom:23px}}
 @media(max-width:370px){.services{grid-template-columns:1fr}.hero h1{font-size:30px}}
@@ -81,33 +80,6 @@ footer{background:#26384d;color:#e9f0f4;padding:35px 0 20px}.footer-grid{display
   <div class="steps"><div class="step"><b>١</b><h3>اختار الخدمة</h3><p>حدد الخدمة التمريضية المطلوبة.</p></div><div class="step"><b>٢</b><h3>املأ بيانات الزيارة</h3><p>اكتب بيانات التواصل والعنوان والموعد المناسب.</p></div><div class="step"><b>٣</b><h3>أرسل الطلب عبر واتساب</h3><p>راجع تفاصيل طلبك وتواصل معنا لتأكيد التوافر.</p></div></div>
  </div>
 </section>
-<section id="areas">
- <div class="container">
-  <div class="section-head"><span class="kicker">المناطق</span><h2>المناطق اللي بنوصلها</h2><p>اختار منطقتك وابعت طلب الزيارة، وبعدها بنراجع التوافر والموعد ونتواصل معاك.</p></div>
-  <div class="areas">
-   <!-- TODO (للتعبئة): استبدل السطور دي بأسماء المناطق الفعلية اللي الخدمة متاحة فيها -->
-   <div class="area todo"><span class="pin">📍</span><span>اسم المنطقة ١</span></div>
-   <div class="area todo"><span class="pin">📍</span><span>اسم المنطقة ٢</span></div>
-   <div class="area todo"><span class="pin">📍</span><span>اسم المنطقة ٣</span></div>
-   <div class="area todo"><span class="pin">📍</span><span>اسم المنطقة ٤</span></div>
-   <div class="area todo"><span class="pin">📍</span><span>اسم المنطقة ٥</span></div>
-   <div class="area todo"><span class="pin">📍</span><span>اسم المنطقة ٦</span></div>
-  </div>
-  <p class="areas-note">لو منطقتك مش في القائمة، ابعتلنا على واتساب وهنراجع التوافر ونرد عليك.</p>
- </div>
-</section>
-<section id="faq">
- <div class="container"><div class="section-head"><span class="kicker">معلومات مهمة</span><h2>الأسئلة الشائعة</h2></div>
-  <div class="faq-list">
-   <details><summary>هل إرسال النموذج يؤكد الحجز؟</summary><p>لا. يتم إرسال طلب الزيارة أولًا، ثم التواصل معك لمراجعة التفاصيل وتأكيد التوافر والموعد.</p></details>
-   <details><summary>هل تحتاج بعض الخدمات إلى وصفة طبية؟</summary><p>نعم، الخدمات التي تستلزم وصفة أو تعليمات طبية لا تُقدّم إلا وفقها وبواسطة ممارس مؤهل.</p></details>
-   <details><summary>كيف أتواصل مع Y CARE؟</summary><p>يمكنك إرسال طلبك من النموذج أو التواصل مباشرة عبر واتساب على الرقم الموضح بالموقع.</p></details>
-   <details><summary>إزاي أعرف إن الموعد متاح؟</summary><p>بعد إرسال الطلب بنراجع التفاصيل والتوافر، وبعدها بنتواصل معاك لتأكيد الموعد.</p></details>
-   <details><summary>هل الخدمة بتتم في البيت؟</summary><p>الخدمات المعروضة في الموقع بتتم كزيارات منزلية، حسب الخدمة المطلوبة وتقييم الحالة.</p></details>
-   <details><summary>مين اللي بيقدّم الخدمة؟</summary><p>بيقدّم الخدمة ممارس مؤهل، والخدمات اللي تحتاج وصفة أو تعليمات طبية بتتم وفقها.</p></details>
-  </div>
- </div>
-</section>
 <section class="booking-wrap" id="booking">
  <div class="container booking-grid">
   <div class="booking-info"><h2>اطلب زيارتك الآن</h2><p>املأ البيانات وسيتم تجهيز رسالة بطلبك لفتحها على واتساب. إرسال الطلب لا يعني تأكيد الحجز؛ سيتم التواصل معك لمراجعة التفاصيل والتوافر.</p><div>واتساب الحجوزات</div><a class="phone" href="https://wa.me/201223312760" target="_blank" rel="noopener">+20 122 331 2760</a></div>
@@ -127,6 +99,15 @@ footer{background:#26384d;color:#e9f0f4;padding:35px 0 20px}.footer-grid{display
    <p class="form-note">يرجى عدم كتابة بيانات طبية شديدة الحساسية في هذا النموذج. بعض الخدمات تتطلب وصفة أو تعليمات طبية.</p>
    <button class="btn teal" type="submit">إرسال طلب الزيارة عبر واتساب</button>
   </form>
+ </div>
+</section>
+<section id="faq">
+ <div class="container"><div class="section-head"><span class="kicker">معلومات مهمة</span><h2>الأسئلة الشائعة</h2></div>
+  <div class="faq-list">
+   <details><summary>هل إرسال النموذج يؤكد الحجز؟</summary><p>لا. يتم إرسال طلب الزيارة أولًا، ثم التواصل معك لمراجعة التفاصيل وتأكيد التوافر والموعد.</p></details>
+   <details><summary>هل تحتاج بعض الخدمات إلى وصفة طبية؟</summary><p>نعم، الخدمات التي تستلزم وصفة أو تعليمات طبية لا تُقدّم إلا وفقها وبواسطة ممارس مؤهل.</p></details>
+   <details><summary>كيف أتواصل مع Y CARE؟</summary><p>يمكنك إرسال طلبك من النموذج أو التواصل مباشرة عبر واتساب على الرقم الموضح بالموقع.</p></details>
+  </div>
  </div>
 </section>
 </main>
